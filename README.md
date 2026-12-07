@@ -17,7 +17,6 @@
 - 🩸 **BloodBridge** – A blood donor management application connecting donors with people in need.
 - ₿ **CryptoInsight AI** – Cryptocurrency price tracking, news aggregation and sentiment analysis.
 - 🌱 **Virtual Plant** – An interactive virtual plant that grows alongside its user.
-- 🌳 **MediTree** – A healthcare records management application with visualized data relationships.
 
 ## 📊 GitHub Stats & Trophies
 
