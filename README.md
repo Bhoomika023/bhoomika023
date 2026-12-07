@@ -1,111 +1,57 @@
-\<!-- ═══════════════════════ HEADER ═══════════════════════ -->
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Bhoomika M</h1>
 
-\<h1 align="center">   Hey there! 👋 I'm Bhoomika M \</h1>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-\<h3 align="center">   Computer Science Engineering Student | Developer | Curious Builder \</h3>
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+ideas+into+applications;Exploring+Software+Development;Learning+DSA+and+Problem+Solving;Always+Learning.+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&duration=3000\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=600\&lines=Building+ideas+into+applications;Exploring+Software+Development;Learning+DSA+and+Problem+Solving;Always+Learning.+Always+Building)." alt="Typing SVG" /> \</p>
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=bhoomika023"><img src="https://www.gitskins.com/api/section/stats?username=bhoomika023&theme=github-dark&mode=dark" alt="bhoomika023's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=bhoomika023&theme=nightowl&hide_border=true&cache_seconds=86400" alt="bhoomika023's GitHub Streak" width="49%" />
+</p>
 
-\<p align="center">   \<img src="[https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif](https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif)" width="100%" alt="Creative developer banner"/> \</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=bhoomika023&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=bhoomika023&theme=github-dark&mode=dark" alt="Bhoomika M's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=bhoomika023&theme=github-dark&mode=dark" alt="bhoomika023's Activity Graph" />
+</p>
 
----
+## 🛠️ Languages & Tools
 
-## ✨ About Me
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-I'm **Bhoomika M**, a Computer Science Engineering student who enjoys exploring technology, solving problems, and turning ideas into practical applications.
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-- 🎓 Pursuing Computer Science Engineering
-- 💻 Exploring software development and application design
-- 🧠 Practicing Data Structures and Algorithms
-- 🛠️ Building projects using Java, Python, C++ and web technologies
-- ☁️ Exploring Cloud Computing and DevOps
-- 🌱 Constantly learning, experimenting and improving
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-> *Curiosity drives me. Creativity guides me. Code brings my ideas to life.*
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
----
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-## 🚀 Featured Projects
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
-A collection of applications and ideas I've worked on.
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-\<table> \<tr> \<td width="50%"> \<h3 align="center">📚 StudyCircle\</h3> \<p align="center"> A collaborative learning platform where school and college students can create study communities, join private rooms, share discussions and learn together. \</p> \<p align="center"> \<b>Java | Spring Boot | MySQL\</b> \</p> \</td> \<td width="50%"> \<h3 align="center">💊 MediTrack\</h3> \<p align="center"> A personal healthcare management application featuring medicine reminders and medical history management. \</p> \<p align="center"> \<b>Java | Servlets | MySQL\</b> \</p> \</td> \</tr> \<tr> \<td width="50%"> \<h3 align="center">🩸 BloodBridge\</h3> \<p align="center"> A blood donor management application that connects donors with people in need through blood group and location-based availability. \</p> \<p align="center"> \<b>Python | MySQL\</b> \</p> \</td> \<td width="50%"> \<h3 align="center">₿ CryptoInsight AI\</h3> \<p align="center"> A cryptocurrency analytics application combining price tracking, financial news and sentiment analysis. \</p> \<p align="center"> \<b>Python | Streamlit | MySQL | TextBlob\</b> \</p> \</td> \</tr> \<tr> \<td width="50%"> \<h3 align="center">🌱 Virtual Plant\</h3> \<p align="center"> An interactive virtual plant experience that grows alongside the user, creating a playful and engaging digital companion. \</p> \<p align="center"> \<b>React | Vite | JavaScript\</b> \</p> \</td> \<td width="50%"> \<h3 align="center">🌳 MediTree\</h3> \<p align="center"> A healthcare records management application designed to organize patient information and visualize relationships between records. \</p> \<p align="center"> \<b>Python | MySQL | Tkinter\</b> \</p> \</td> \</tr> \</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=bhoomika023&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=bhoomika023&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=bhoomika023&theme=github-dark&mode=dark" />
+</picture>
 
----
+<div align="center">
+  <!---->
+</div>
 
-## 🛠️ Languages & Technologies
-
-### Programming Languages
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=java,cpp,c,python,javascript&theme=dark](https://skillicons.dev/icons?i=java,cpp,c,python,javascript\&theme=dark)" /> \</p>
-
-### Frontend Development
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,react,vite&theme=dark](https://skillicons.dev/icons?i=html,css,react,vite\&theme=dark)" /> \</p>
-
-### Backend Development
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark](https://skillicons.dev/icons?i=spring,nodejs,express\&theme=dark)" /> \</p>
-
-### Databases
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=mysql,mongodb&theme=dark](https://skillicons.dev/icons?i=mysql,mongodb\&theme=dark)" /> \</p>
-
-### Tools, DevOps & Cloud
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,docker,kubernetes,jenkins,gcp&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,docker,kubernetes,jenkins,gcp\&theme=dark)" />
-\</p>
-
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=bhoomika023&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=bhoomika023\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Stats"/>   \<img width="49%" src="[https://streak-stats.demolab.com?user=bhoomika023&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=bhoomika023\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/> \</p>
-
-\<p align="center">   \<img width="55%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=bhoomika023&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=bhoomika023\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/> \</p>
-
----
-
-## 🏆 GitHub Trophies
-
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=bhoomika023&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1](https://github-profile-trophy.vercel.app/?username=bhoomika023\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&row=1)" width="100%" alt="GitHub Trophies"/>
-\</p>
-
----
-
-## 📈 Contribution Activity
-
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=bhoomika023&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=bhoomika023\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" alt="Contribution Activity Graph"/> \</p>
-
-### 🐍 Contribution Snake
-
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/bhoomika023/bhoomika023/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/bhoomika023/bhoomika023/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake"/>
-\</p>
-
----
-
-## 🌐 Connect With Me
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/bhoomika023](https://github.com/bhoomika023)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
-
----
-
-\<p align="center">
-&#x20; \<i>"The best way to predict the future is to build it."\</i>
-\</p>
-
-\<h3 align="center">Thanks for visiting! ✨\</h3>
-
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=bhoomika023&style=for-the-badge&color=8B5CF6](https://komarev.com/ghpvc/?username=bhoomika023\&style=for-the-badge\&color=8B5CF6)" alt="Profile Views"/>
-\</p>
+<p align="center"><sub>Bhoomika M · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=bhoomika023">GitSkins</a></sub></p>
