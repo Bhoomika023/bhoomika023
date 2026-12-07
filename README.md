@@ -18,27 +18,6 @@
 - ₿ **CryptoInsight AI** – Cryptocurrency price tracking, news aggregation and sentiment analysis.
 - 🌱 **Virtual Plant** – An interactive virtual plant that grows alongside its user.
 
-## 📊 GitHub Stats & Trophies
-
-<p align="center">
-  <a href="https://github.com/bhoomika023">
-    <img src="https://github-readme-stats.vercel.app/api?username=bhoomika023&theme=github_dark&show_icons=true&hide_border=true" alt="Bhoomika's GitHub Stats" width="49%" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=bhoomika023&theme=nightowl&hide_border=true&cache_seconds=86400" alt="Bhoomika's GitHub Streak" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhoomika023&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=bhoomika023&theme=darkhub&no-frame=true&row=1" alt="GitHub Trophies" />
-</p>
-
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=bhoomika023&theme=github-compact&hide_border=true" alt="Bhoomika's Activity Graph" />
-</p>
-
 ## 🛠️ Languages & Tools
 
 > ## Programming Languages
